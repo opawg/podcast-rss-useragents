@@ -2268,6 +2268,24 @@
         "reportssubs": "0"
     },
     {
+        "pattern": "Tripod\/1.0 Podcast Sync",
+        "name": "Tripod - server",
+        "slug": "tripod.benricemccarthy.com",
+        "url": "https:\/\/tripod.benricemccarthy.com\/crawler",
+        "acceptsaac": "0",
+        "acceptsopus": "0",
+        "reportssubs": "1"
+    },
+    {
+        "pattern": "Tripod\/",
+        "name": "Tripod - via app",
+        "slug": "tripod.benricemccarthy.com",
+        "url": "https:\/\/tripod.benricemccarthy.com\/crawler",
+        "acceptsaac": "0",
+        "acceptsopus": "0",
+        "reportssubs": "0"
+    },
+    {
         "pattern": "Tumult",
         "name": "Tumult",
         "slug": "tumult-podcast.fr",
