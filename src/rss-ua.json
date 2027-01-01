@@ -2250,6 +2250,15 @@
         "reportssubs": "0"
     },
     {
+        "pattern": "TPod\/",
+        "name": "TPod",
+        "slug": "tpod.app",
+        "url": "https:\/\/tpod.app",
+        "acceptsaac": "0",
+        "acceptsopus": "0",
+        "reportssubs": "0"
+    },
+    {
         "pattern": "Transistor.fm\/",
         "name": "Transistor",
         "slug": "fm.transistor",
